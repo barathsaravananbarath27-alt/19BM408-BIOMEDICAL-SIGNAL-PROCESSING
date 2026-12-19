@@ -63,11 +63,13 @@ The steps involved are:
 7.	Verify whether the filter satisfies the given constraints.
 
 # MATLAB CODE :
-<img width="729" height="1280" alt="WhatsApp Image 2026-12-19 at 10 53 15 AM" src="https://github.com/user-attachments/assets/2f6bce6a-6bf6-4c98-aad0-40ea1b7c8aea" />
-<img width="674" height="1280" alt="WhatsApp Image 2026-12-19 at 10 53 15 AM (1)" src="https://github.com/user-attachments/assets/8b93f103-ccf5-41e5-93c6-e3cb4e0fffd0" />
+<img width="1280" height="1062" alt="WhatsApp Image 2026-12-19 at 10 55 29 AM" src="https://github.com/user-attachments/assets/54e0f71b-5ed3-4d4c-95c8-435b3003b692" />
+<img width="1077" height="1280" alt="WhatsApp Image 2026-12-19 at 10 55 55 AM" src="https://github.com/user-attachments/assets/d56fa2a9-33a3-4875-a0e8-be838944bfc0" />
+
 
 # OUTPUT GRAPH :
-<img width="733" height="1280" alt="WhatsApp Image 2026-12-19 at 10 53 15 AM (2)" src="https://github.com/user-attachments/assets/69cc32a9-4a21-4e4f-916c-7604d3bbe282" />
+<img width="1280" height="1073" alt="WhatsApp Image 2026-12-19 at 10 56 26 AM" src="https://github.com/user-attachments/assets/f8edecfe-264e-4c23-baa1-825445b85b10" />
+
 
 # RESULT:
 A digital Butterworth low pass filter satisfying the given constraints was successfully designed using the bilinear transformation method and its frequency response was verified using MATLAB.
